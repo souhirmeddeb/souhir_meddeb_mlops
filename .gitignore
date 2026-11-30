@@ -1,8 +1,28 @@
+# Environnement Python
 .venv/
+venv/
 __pycache__/
 .pytest_cache/
 *.pyc
+
+# Prefect
 .prefect/
+
+# Logs
 *.log
+
+# Modèles générés
 *.joblib
 *.save
+
+# Secrets et variables d'environnement
+.env
+.env.*
+!.env.example
+
+# Données locales
+Churn_Modelling.csv
+
+# Cache et fichiers temporaires
+*.tmp
+.DS_Store
